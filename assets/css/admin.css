@@ -1,0 +1,321 @@
+:root {
+  --quick-bg-main: #d7ecff;
+  --quick-bg-card: #e5e7eb;
+  --quick-border: #6b7280;
+  --quick-bg-inner: #d9dde2;
+  --quick-inner-border: #364152;
+  --quick-text-primary: #000000;
+  --quick-text-secondary: #000000;
+  --quick-text-muted: #1f2937;
+  --quick-heading-navy: #112b57;
+  --quick-subheading-green: #1f5b2a;
+  --quick-blue: #1f6ef5;
+  --quick-blue-hover: #1759c8;
+  --quick-green: #1f9d55;
+  --quick-green-hover: #177a41;
+  --quick-link-grass: #4c9a2a;
+  --quick-link-visited-darkblue: #1f3f78;
+  --quick-alert-orange: #f59e0b;
+  --quick-alert-orange-bg: #fff4df;
+  --quick-danger: #d72638;
+  --quick-row-light-grey: #e5e7eb;
+  --quick-row-grey: #cfd4db;
+}
+
+body[class*="quick-"] #wpbody-content,
+body[class*="quick-"] #wpbody-content .wrap,
+body[class*="quick-"] #wpbody-content .wrap.quick-admin,
+body[class*="quick-"] #wpbody-content .quick-wrapper,
+body[class*="quick-"] #wpbody-content .quick-admin,
+body[class*="quick-"] #wpbody-content [class*="quick-"] {
+  background: var(--quick-bg-main);
+  color: var(--quick-text-primary);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+body[class*="quick-"] #wpbody-content .wrap.quick-admin,
+body[class*="quick-"] #wpbody-content .quick-wrapper,
+body[class*="quick-"] #wpbody-content .quick-admin,
+body[class*="quick-"] #wpbody-content .quick-panel,
+body[class*="quick-"] #wpbody-content .quick-card,
+body[class*="quick-"] #wpbody-content .qmail-card,
+body[class*="quick-"] #wpbody-content .qship-panel,
+body[class*="quick-"] #wpbody-content .qfrm-card,
+body[class*="quick-"] #wpbody-content .qpnt-card,
+body[class*="quick-"] #wpbody-content .qedt-card,
+body[class*="quick-"] #wpbody-content .qacc-card,
+body[class*="quick-"] #wpbody-content .qaud-card,
+body[class*="quick-"] #wpbody-content .rclcc-card,
+body[class*="quick-"] #wpbody-content .qtrf-card,
+body[class*="quick-"] #wpbody-content .qsit-card,
+body[class*="quick-"] #wpbody-content .qiim-card,
+body[class*="quick-"] #wpbody-content .qque-card,
+body[class*="quick-"] #wpbody-content .qquo-card,
+body[class*="quick-"] #wpbody-content .qlic-card {
+  background: var(--quick-bg-card);
+  border: 1px solid var(--quick-border);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+body[class*="quick-"] #wpbody-content .wrap.quick-admin,
+body[class*="quick-"] #wpbody-content .quick-wrapper,
+body[class*="quick-"] #wpbody-content .quick-admin {
+  padding: 16px;
+}
+
+body[class*="quick-"] #wpbody-content .quick-content,
+body[class*="quick-"] #wpbody-content .quick-panel-content,
+body[class*="quick-"] #wpbody-content .quick-card-content,
+body[class*="quick-"] #wpbody-content .quick-inner,
+body[class*="quick-"] #wpbody-content .inside,
+body[class*="quick-"] #wpbody-content .postbox .inside,
+body[class*="quick-"] #wpbody-content .form-table,
+body[class*="quick-"] #wpbody-content .meta-box-sortables,
+body[class*="quick-"] #wpbody-content .qmail-preview,
+body[class*="quick-"] #wpbody-content .qship-grid,
+body[class*="quick-"] #wpbody-content .qship-preset-card,
+body[class*="quick-"] #wpbody-content .qmail-grid,
+body[class*="quick-"] #wpbody-content .qfrm-grid,
+body[class*="quick-"] #wpbody-content .qedt-grid,
+body[class*="quick-"] #wpbody-content .qiim-grid,
+body[class*="quick-"] #wpbody-content .qpnt-grid,
+body[class*="quick-"] #wpbody-content .qtrf-grid,
+body[class*="quick-"] #wpbody-content .qsit-grid,
+body[class*="quick-"] #wpbody-content .qque-grid,
+body[class*="quick-"] #wpbody-content .qquo-grid {
+  background: var(--quick-bg-inner);
+  border: 1px solid var(--quick-inner-border);
+  border-radius: 8px;
+}
+
+body[class*="quick-"] #wpbody-content h1,
+body[class*="quick-"] #wpbody-content .quick-title,
+body[class*="quick-"] #wpbody-content .quick-header h1,
+body[class*="quick-"] #wpbody-content .wrap h1 {
+  color: var(--quick-heading-navy);
+  border-bottom: 2px solid var(--quick-green);
+  padding-bottom: 8px;
+}
+
+body[class*="quick-"] #wpbody-content h2,
+body[class*="quick-"] #wpbody-content h3,
+body[class*="quick-"] #wpbody-content h4,
+body[class*="quick-"] #wpbody-content .quick-subtitle,
+body[class*="quick-"] #wpbody-content .quick-panel-header h2,
+body[class*="quick-"] #wpbody-content .quick-card-title,
+body[class*="quick-"] #wpbody-content .wrap h2,
+body[class*="quick-"] #wpbody-content .wrap h3,
+body[class*="quick-"] #wpbody-content .wrap h4 {
+  color: var(--quick-subheading-green);
+}
+
+body[class*="quick-"] #wpbody-content p,
+body[class*="quick-"] #wpbody-content li,
+body[class*="quick-"] #wpbody-content td,
+body[class*="quick-"] #wpbody-content th,
+body[class*="quick-"] #wpbody-content label,
+body[class*="quick-"] #wpbody-content span,
+body[class*="quick-"] #wpbody-content div,
+body[class*="quick-"] #wpbody-content input,
+body[class*="quick-"] #wpbody-content select,
+body[class*="quick-"] #wpbody-content textarea {
+  color: var(--quick-text-primary);
+}
+
+body[class*="quick-"] #wpbody-content a {
+  color: var(--quick-link-grass);
+}
+
+body[class*="quick-"] #wpbody-content a:visited {
+  color: var(--quick-link-visited-darkblue);
+}
+
+body[class*="quick-"] #wpbody-content a:hover {
+  text-decoration: underline;
+}
+
+body[class*="quick-"] #wpbody-content .button,
+body[class*="quick-"] #wpbody-content button,
+body[class*="quick-"] #wpbody-content input[type="submit"],
+body[class*="quick-"] #wpbody-content input[type="button"],
+body[class*="quick-"] #wpbody-content input[type="reset"] {
+  border-radius: 6px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+body[class*="quick-"] #wpbody-content .button-primary,
+body[class*="quick-"] #wpbody-content .quick-btn-primary,
+body[class*="quick-"] #wpbody-content button.quick-btn-primary,
+body[class*="quick-"] #wpbody-content button[data-role="primary"] {
+  background: var(--quick-blue);
+  color: #ffffff;
+  border-color: var(--quick-blue);
+}
+
+body[class*="quick-"] #wpbody-content .button-primary:hover,
+body[class*="quick-"] #wpbody-content .quick-btn-primary:hover,
+body[class*="quick-"] #wpbody-content button.quick-btn-primary:hover,
+body[class*="quick-"] #wpbody-content button[data-role="primary"]:hover {
+  background: var(--quick-blue-hover);
+  border-color: var(--quick-blue-hover);
+}
+
+body[class*="quick-"] #wpbody-content .quick-btn-success,
+body[class*="quick-"] #wpbody-content .button.quick-btn-success,
+body[class*="quick-"] #wpbody-content button[data-role="success"],
+body[class*="quick-"] #wpbody-content .button.save,
+body[class*="quick-"] #wpbody-content .button.apply,
+body[class*="quick-"] #wpbody-content input.save,
+body[class*="quick-"] #wpbody-content input.apply {
+  background: var(--quick-green);
+  color: #ffffff;
+  border-color: var(--quick-green);
+}
+
+body[class*="quick-"] #wpbody-content .quick-btn-success:hover,
+body[class*="quick-"] #wpbody-content .button.quick-btn-success:hover,
+body[class*="quick-"] #wpbody-content button[data-role="success"]:hover,
+body[class*="quick-"] #wpbody-content .button.save:hover,
+body[class*="quick-"] #wpbody-content .button.apply:hover,
+body[class*="quick-"] #wpbody-content input.save:hover,
+body[class*="quick-"] #wpbody-content input.apply:hover {
+  background: var(--quick-green-hover);
+  border-color: var(--quick-green-hover);
+}
+
+body[class*="quick-"] #wpbody-content .button-link-delete,
+body[class*="quick-"] #wpbody-content .quick-btn-danger,
+body[class*="quick-"] #wpbody-content button[data-role="danger"] {
+  background: var(--quick-danger);
+  color: #ffffff;
+  border-color: var(--quick-danger);
+}
+
+body[class*="quick-"] #wpbody-content .notice,
+body[class*="quick-"] #wpbody-content .quick-notice,
+body[class*="quick-"] #wpbody-content .notice.notice-warning,
+body[class*="quick-"] #wpbody-content .notice.notice-error,
+body[class*="quick-"] #wpbody-content .notice.notice-success,
+body[class*="quick-"] #wpbody-content .notice.notice-info {
+  border-left-width: 4px;
+  border-left-style: solid;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+body[class*="quick-"] #wpbody-content .notice-warning,
+body[class*="quick-"] #wpbody-content .quick-notice-warning {
+  border-left-color: var(--quick-alert-orange);
+  background: var(--quick-alert-orange-bg);
+}
+
+body[class*="quick-"] #wpbody-content .notice-success,
+body[class*="quick-"] #wpbody-content .quick-notice-success {
+  border-left-color: var(--quick-green);
+  background: #effaf3;
+}
+
+body[class*="quick-"] #wpbody-content .notice-error,
+body[class*="quick-"] #wpbody-content .quick-notice-error {
+  border-left-color: var(--quick-danger);
+  background: #fdeff1;
+}
+
+body[class*="quick-"] #wpbody-content .notice-info,
+body[class*="quick-"] #wpbody-content .quick-notice-info {
+  border-left-color: var(--quick-blue);
+  background: #eef4ff;
+}
+
+body[class*="quick-"] #wpbody-content table,
+body[class*="quick-"] #wpbody-content .widefat,
+body[class*="quick-"] #wpbody-content .wp-list-table,
+body[class*="quick-"] #wpbody-content .quick-table,
+body[class*="quick-"] #wpbody-content .qmail-table,
+body[class*="quick-"] #wpbody-content .qship-table,
+body[class*="quick-"] #wpbody-content .qfrm-table,
+body[class*="quick-"] #wpbody-content .qedt-table,
+body[class*="quick-"] #wpbody-content .qiim-table,
+body[class*="quick-"] #wpbody-content .qpnt-table,
+body[class*="quick-"] #wpbody-content .qtrf-table,
+body[class*="quick-"] #wpbody-content .qsit-table,
+body[class*="quick-"] #wpbody-content .qque-table,
+body[class*="quick-"] #wpbody-content .qquo-table,
+body[class*="quick-"] #wpbody-content .qacc-table,
+body[class*="quick-"] #wpbody-content .qaud-table,
+body[class*="quick-"] #wpbody-content .rclcc-table,
+body[class*="quick-"] #wpbody-content .qlic-table {
+  border-collapse: collapse;
+  border: 1px solid var(--quick-border);
+  background: var(--quick-bg-card);
+}
+
+body[class*="quick-"] #wpbody-content table thead th,
+body[class*="quick-"] #wpbody-content .widefat thead th,
+body[class*="quick-"] #wpbody-content .wp-list-table thead th,
+body[class*="quick-"] #wpbody-content .quick-table thead th {
+  background: #c6cbd3;
+  color: #000000;
+  border-bottom: 1px solid var(--quick-border);
+}
+
+body[class*="quick-"] #wpbody-content table tbody tr:nth-child(odd),
+body[class*="quick-"] #wpbody-content .widefat tbody tr:nth-child(odd),
+body[class*="quick-"] #wpbody-content .wp-list-table tbody tr:nth-child(odd),
+body[class*="quick-"] #wpbody-content .quick-table tbody tr:nth-child(odd) {
+  background: var(--quick-row-light-grey);
+}
+
+body[class*="quick-"] #wpbody-content table tbody tr:nth-child(even),
+body[class*="quick-"] #wpbody-content .widefat tbody tr:nth-child(even),
+body[class*="quick-"] #wpbody-content .wp-list-table tbody tr:nth-child(even),
+body[class*="quick-"] #wpbody-content .quick-table tbody tr:nth-child(even) {
+  background: var(--quick-row-grey);
+}
+
+body[class*="quick-"] #wpbody-content table td,
+body[class*="quick-"] #wpbody-content table th,
+body[class*="quick-"] #wpbody-content .widefat td,
+body[class*="quick-"] #wpbody-content .widefat th,
+body[class*="quick-"] #wpbody-content .wp-list-table td,
+body[class*="quick-"] #wpbody-content .wp-list-table th,
+body[class*="quick-"] #wpbody-content .quick-table td,
+body[class*="quick-"] #wpbody-content .quick-table th {
+  color: #000000;
+  border-bottom: 1px solid var(--quick-border);
+  padding: 10px;
+}
+
+body[class*="quick-"] #wpbody-content input[type="text"],
+body[class*="quick-"] #wpbody-content input[type="number"],
+body[class*="quick-"] #wpbody-content input[type="email"],
+body[class*="quick-"] #wpbody-content input[type="url"],
+body[class*="quick-"] #wpbody-content input[type="password"],
+body[class*="quick-"] #wpbody-content textarea,
+body[class*="quick-"] #wpbody-content select {
+  background: #ffffff;
+  border: 1px solid var(--quick-border);
+  color: #000000;
+  border-radius: 6px;
+}
+
+body[class*="quick-"] #wpbody-content .quick-grid,
+body[class*="quick-"] #wpbody-content .qmail-grid,
+body[class*="quick-"] #wpbody-content .qship-grid,
+body[class*="quick-"] #wpbody-content .qfrm-grid,
+body[class*="quick-"] #wpbody-content .qpnt-grid,
+body[class*="quick-"] #wpbody-content .qedt-grid,
+body[class*="quick-"] #wpbody-content .qiim-grid,
+body[class*="quick-"] #wpbody-content .qsit-grid,
+body[class*="quick-"] #wpbody-content .qtrf-grid,
+body[class*="quick-"] #wpbody-content .qque-grid,
+body[class*="quick-"] #wpbody-content .qquo-grid,
+body[class*="quick-"] #wpbody-content .qacc-grid,
+body[class*="quick-"] #wpbody-content .qaud-grid,
+body[class*="quick-"] #wpbody-content .rclcc-grid,
+body[class*="quick-"] #wpbody-content .qlic-grid {
+  display: grid;
+  gap: 12px;
+}
